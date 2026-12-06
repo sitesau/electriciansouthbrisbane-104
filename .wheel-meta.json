@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1125,
+  "structure": "umbrella",
+  "slug": "electriciansouthbrisbane-104",
+  "project": "electrical-services-south-brisbane-glossary-f1e56d750f8ea6b6fb9",
+  "parent_t1_ref": "electriciansouthbrisbane-151",
+  "node_role": "feeder",
+  "money_target": "electriciansouthbrisbane.au",
+  "primary_kw": "electrical services south brisbane glossary",
+  "intended_url": "http://electrical-services-south-brisbane-glossary-f1e56d750f8ea6b6fb9.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "e4a479aae6647411",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/electrical-services-south-brisbane-aaf364c43b3c1ea74fefe893c508/",
+      "anchor": "this guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
